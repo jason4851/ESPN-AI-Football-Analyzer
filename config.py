@@ -4,8 +4,8 @@ League configuration.
 Fill these in with your own values. See README.md for how to find each one.
 """
 
-LEAGUE_ID = 1636796393         # int - found in your ESPN league URL
-YEAR = 2026                 # int - current season
+LEAGUE_ID =         # int - found in your ESPN league URL
+YEAR =                 # int - current season
 
 # Only needed for PRIVATE leagues. Leave as empty strings "" if your league is public.
 ESPN_S2 = ""                # long string cookie value
@@ -16,11 +16,11 @@ MY_TEAM_NAME = "Jason's Big TDs"
 
 
 OTHER_TEAM_NAMES = [
-    "Koenigsek",
-    "Blind Tism Bandits",
-    "GuJew",
-    "Keyshawn's Johnson",
-    "Shortstack",
+    "Team 1",
+    "Team 2",
+    "Team 3",
+    "Team 4",
+    "Team 5",
 ]
 
 GEMINI_API_KEY = ""
